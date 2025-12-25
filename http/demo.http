@@ -1,0 +1,17 @@
+
+GET http://localhost:8080/demo
+Accept: application/json
+
+###
+
+POST http://localhost:8080/hello/post
+Content-Type: application/x-www-form-urlencoded
+
+name=demo
+
+###
+
+GET http://localhost:8080/demo/list
+Accept: application/json
+
+###
